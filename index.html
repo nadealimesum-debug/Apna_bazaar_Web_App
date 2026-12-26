@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <p class="creator">Created by <strong>Nade Ali</strong></p>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apna Bazar | Everyday style, better prices</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">FREE DELIVERY ON ORDERS ABOVE Rs. 3,000 <span>•</span> CASH ON DELIVERY AVAILABLE</div>
+  <header class="site-header">
+    <a class="logo" href="#"><span class="logo-mark">A</span><span>apna<span class="logo-accent">bazar</span><small>STYLE FOR EVERYONE</small></span></a>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#shop" data-category-link="Shoes">Shoes</a>
+      <a href="#shop" data-category-link="Clothing">Clothing</a><a href="#shop" data-category-link="Watches">Watches</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <button class="cart-button" id="cartToggle">Bag <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR STYLE. YOUR BAZAR.</p>
+        <h1>Good looks.<br><em>Great prices.</em></h1>
+        <p class="hero-description">Fresh everyday essentials, handpicked for you. Find your next favourite without stretching your budget.</p>
+        <a class="primary-btn" href="#shop">Explore collection <span>→</span></a>
+        <div class="hero-note"><span class="note-line"></span> EVERYTHING UNDER <strong>Rs. 5,000</strong></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+        <div class="hero-sticker"><strong>5000</strong><span>RUPEES<br>MAXIMUM</span></div>
+        <div class="hero-caption">THE EVERYDAY EDIT <span>— 01 / 04</span></div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span class="benefit-icon">✦</span><span><b>Budget friendly</b><small>All items under Rs. 5,000</small></span></div>
+      <div><span class="benefit-icon">↗</span><span><b>Easy shopping</b><small>Simple and secure checkout</small></span></div>
+      <div><span class="benefit-icon">♡</span><span><b>Everyday essentials</b><small>Style for every occasion</small></span></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE APNA EDIT</p><h2>Find your <em>favourite.</em></h2></div>
+        <p>Little upgrades. Lovely prices.</p>
+      </div>
+      <div class="shop-toolbar">
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="All">All items</button>
+          <button class="filter" data-filter="Shoes">Shoes</button>
+          <button class="filter" data-filter="Jackets">Jackets</button>
+          <button class="filter" data-filter="Shirts">Shirts</button>
+          <button class="filter" data-filter="Watches">Watches</button>
+        </div>
+        <label class="sort-label">SORT BY <select id="sortSelect"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label>
+      </div>
+      <div class="search-row" id="searchRow"><input id="searchInput" type="search" placeholder="Search shoes, shirts, watches..."></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="promo">
+      <div><p class="eyebrow">A LITTLE SOMETHING FOR YOU</p><h2>Style that feels good.<br><em>Prices that feel better.</em></h2></div>
+      <a class="light-btn" href="#shop">Shop the collection →</a>
+      <div class="promo-orbit">AB</div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo footer-logo" href="#"><span class="logo-mark">A</span><span>apna<span class="logo-accent">bazar</span><small>STYLE FOR EVERYONE</small></span></a>
+    <p>Everyday finds. Friendly prices. Made for you.</p>
+    <span class="copyright">© 2026 Apna Bazar. Demo storefront.</span>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-heading"><div><p class="eyebrow">YOUR PICKS</p><h3>Shopping bag</h3></div><button id="closeCart" class="close-btn">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Your bag is waiting for something nice.</p></div>
+    <div class="cart-bottom"><div class="total-line"><span>Subtotal</span><strong id="cartTotal">Rs. 0</strong></div><p>Delivery charges, if any, are calculated at checkout.</p><button class="checkout-btn" id="checkoutBtn">Continue to checkout →</button></div>
+  </aside>
+  <div class="toast" id="toast">Added to your bag</div>
+  <script src="script.js"></script>
+</body>
+</html>
